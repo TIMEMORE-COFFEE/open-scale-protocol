@@ -339,3 +339,10 @@ scale→App
 | Header | Opcode | Cmd | Length | Data | CRC |
 | --- | --- | --- | --- | --- | --- |
 | 0xA55A | 0x03 | 0x1A | 0x0001 | `0x00` fail<br>`0x01` success | 2byte |
+
+## License
+
+Copyright 2026 TIMEMORE.
+
+This document is licensed under the [Creative Commons Attribution 4.0 International License](LICENSE) (CC BY 4.0).
+
